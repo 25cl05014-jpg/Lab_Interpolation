@@ -19,9 +19,9 @@ This project applies Inverse Distance Weighting (IDW), a deterministic spatial i
 - **Output:** A continuous raster surface representing estimated values for Air temperature and Land surface temperature across the study area
 
 ## Results
-The interpolated surface showed higher Air temperature values toward the centre of study region
+The interpolated surface showed higher and lower Air temperature both values toward the centre of study region
 
-Adding a screenshot of the final interpolated map here will make this project far more visually compelling.
+And for Land surface Temperature , Lower values are observed near the centre and higher values are concentrated around Northern and South western area of study region 
 
 ## Skills Demonstrated
 - GIS-based spatial interpolation
